@@ -1,3 +1,9 @@
+/*
+Program (42) -> Write a program to count the number of lines in a text file.
+
+Solution: File Handling
+*/
+
 #include <stdio.h>
 
 int main()
@@ -34,3 +40,4 @@ int main()
 
     return 0;
 }
+`

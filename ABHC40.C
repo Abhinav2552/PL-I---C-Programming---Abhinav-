@@ -1,3 +1,9 @@
+/*
+Program (40) ->
+Write a program to exchange the values of two variables using call by reference.
+Solution: Pointer - Call by reference
+*/
+
 #include <stdio.h>
 
 // Function to exchange values using pointers
